@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:minHeight="@dimen/header_min_height"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/back_button_inset"
+        android:paddingEnd="@dimen/screen_spacing">
+
+        <ImageButton
+            android:id="@+id/settings_back_button"
+            android:layout_width="@dimen/settings_back_icon_container_size"
+            android:layout_height="@dimen/settings_back_icon_container_size"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/settings_back"
+            android:scaleType="center"
+            android:src="@drawable/ic_settings_back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/settings_end_padding"
+            android:accessibilityHeading="true"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/main_settings"
+            android:textColor="@color/main_button_content"
+            android:textSize="@dimen/main_text_size" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/header_bottom_spacing"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_spacing"
+            android:paddingEnd="@dimen/settings_end_padding">
+
+            <com.google.android.material.switchmaterial.SwitchMaterial
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:gravity="center_vertical"
+                android:minHeight="@dimen/settings_row_height"
+                android:paddingStart="0dp"
+                android:paddingEnd="3dp"
+                android:text="@string/settings_dark_theme"
+                android:textAppearance="@style/TextAppearance.PlaylistMaker.SettingsLabel"
+                app:switchPadding="@dimen/screen_spacing"
+                app:thumbTint="@color/settings_switch_thumb"
+                app:trackTint="@color/settings_switch_track" />
+
+            <TextView
+                style="@style/PlaylistMakerSettingsRow"
+                app:drawableEndCompat="@drawable/ic_settings_share"
+                android:text="@string/settings_share" />
+
+            <TextView
+                style="@style/PlaylistMakerSettingsRow"
+                app:drawableEndCompat="@drawable/ic_settings_support"
+                android:text="@string/settings_support" />
+
+            <TextView
+                style="@style/PlaylistMakerSettingsRow"
+                app:drawableEndCompat="@drawable/ic_settings_forward"
+                android:text="@string/settings_agreement" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

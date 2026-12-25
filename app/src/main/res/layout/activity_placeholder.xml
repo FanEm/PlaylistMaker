@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fitsSystemWindows="true">
+
+    <TextView
+        android:id="@+id/screen_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginHorizontal="@dimen/screen_spacing"
+        android:accessibilityHeading="true"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:textColor="@color/main_button_content"
+        android:textSize="@dimen/main_text_size"
+        tools:text="@string/main_search" />
+
+    <ImageButton
+        android:id="@+id/back_button"
+        android:layout_width="@dimen/settings_back_icon_container_size"
+        android:layout_height="@dimen/settings_back_icon_container_size"
+        android:layout_gravity="top|start"
+        android:layout_margin="@dimen/back_button_inset"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/settings_back"
+        android:scaleType="center"
+        android:src="@drawable/ic_settings_back" />
+</FrameLayout>
