@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="main_background">@color/main_button_content</color>
+    <color name="screen_background">@color/main_button_content</color>
+    <color name="screen_title">@color/white</color>
+    <color name="settings_label">@color/white</color>
+    <color name="settings_icon">@color/white</color>
+    <color name="settings_switch_thumb_checked">@color/blue</color>
+    <color name="settings_switch_track_checked">#7A9FBBF3</color>
+    <color name="search_field_background">@color/white</color>
+    <color name="search_field_hint">@color/main_button_content</color>
+</resources>
