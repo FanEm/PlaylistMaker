@@ -10,4 +10,7 @@
     <string name="settings_share">Share the app</string>
     <string name="settings_support">Contact support</string>
     <string name="settings_agreement">User agreement</string>
+    <string name="settings_no_email_app">No email app found</string>
+    <string name="settings_no_browser">No browser found</string>
+    <string name="search_clear_query">Clear search query</string>
 </resources>
