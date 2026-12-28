@@ -3,7 +3,6 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
     android:fitsSystemWindows="true"
     android:orientation="vertical">
 
@@ -18,22 +17,16 @@
 
         <ImageButton
             android:id="@+id/settings_back_button"
-            android:layout_width="@dimen/settings_back_icon_container_size"
-            android:layout_height="@dimen/settings_back_icon_container_size"
-            android:background="?attr/selectableItemBackgroundBorderless"
-            android:contentDescription="@string/settings_back"
-            android:scaleType="center"
-            android:src="@drawable/ic_settings_back" />
+            style="@style/PlaylistMakerBackButton"
+            android:contentDescription="@string/settings_back" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginStart="@dimen/settings_end_padding"
             android:accessibilityHeading="true"
-            android:fontFamily="sans-serif-medium"
             android:text="@string/main_settings"
-            android:textColor="@color/main_button_content"
-            android:textSize="@dimen/main_text_size" />
+            android:textAppearance="@style/TextAppearance.PlaylistMaker.ScreenTitle" />
     </LinearLayout>
 
     <ScrollView
@@ -50,13 +43,14 @@
             android:paddingEnd="@dimen/settings_end_padding">
 
             <com.google.android.material.switchmaterial.SwitchMaterial
+                android:id="@+id/dark_theme_switch"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:checked="true"
                 android:gravity="center_vertical"
                 android:minHeight="@dimen/settings_row_height"
                 android:paddingStart="0dp"
-                android:paddingEnd="3dp"
+                android:paddingEnd="@dimen/settings_switch_end_padding"
+                android:saveEnabled="false"
                 android:text="@string/settings_dark_theme"
                 android:textAppearance="@style/TextAppearance.PlaylistMaker.SettingsLabel"
                 app:switchPadding="@dimen/screen_spacing"
@@ -64,19 +58,22 @@
                 app:trackTint="@color/settings_switch_track" />
 
             <TextView
+                android:id="@+id/settings_share"
                 style="@style/PlaylistMakerSettingsRow"
-                app:drawableEndCompat="@drawable/ic_settings_share"
-                android:text="@string/settings_share" />
+                android:text="@string/settings_share"
+                app:drawableEndCompat="@drawable/ic_settings_share" />
 
             <TextView
+                android:id="@+id/settings_support"
                 style="@style/PlaylistMakerSettingsRow"
-                app:drawableEndCompat="@drawable/ic_settings_support"
-                android:text="@string/settings_support" />
+                android:text="@string/settings_support"
+                app:drawableEndCompat="@drawable/ic_settings_support" />
 
             <TextView
+                android:id="@+id/settings_agreement"
                 style="@style/PlaylistMakerSettingsRow"
-                app:drawableEndCompat="@drawable/ic_settings_forward"
-                android:text="@string/settings_agreement" />
+                android:text="@string/settings_agreement"
+                app:drawableEndCompat="@drawable/ic_settings_forward" />
         </LinearLayout>
     </ScrollView>
 </LinearLayout>

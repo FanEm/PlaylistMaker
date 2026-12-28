@@ -3,7 +3,6 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
     android:fitsSystemWindows="true">
 
     <TextView
@@ -13,20 +12,14 @@
         android:layout_gravity="center"
         android:layout_marginHorizontal="@dimen/screen_spacing"
         android:accessibilityHeading="true"
-        android:fontFamily="sans-serif-medium"
         android:gravity="center"
-        android:textColor="@color/main_button_content"
-        android:textSize="@dimen/main_text_size"
+        android:textAppearance="@style/TextAppearance.PlaylistMaker.ScreenTitle"
         tools:text="@string/main_search" />
 
     <ImageButton
         android:id="@+id/back_button"
-        android:layout_width="@dimen/settings_back_icon_container_size"
-        android:layout_height="@dimen/settings_back_icon_container_size"
+        style="@style/PlaylistMakerBackButton"
         android:layout_gravity="top|start"
         android:layout_margin="@dimen/back_button_inset"
-        android:background="?attr/selectableItemBackgroundBorderless"
-        android:contentDescription="@string/settings_back"
-        android:scaleType="center"
-        android:src="@drawable/ic_settings_back" />
+        android:contentDescription="@string/settings_back" />
 </FrameLayout>

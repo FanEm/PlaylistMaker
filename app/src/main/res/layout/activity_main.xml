@@ -4,7 +4,6 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/main_background"
     android:fitsSystemWindows="true"
     tools:context=".MainActivity">
 
@@ -14,45 +13,35 @@
         android:layout_height="match_parent"
         android:orientation="vertical"
         android:paddingHorizontal="@dimen/screen_spacing"
-        android:paddingBottom="28dp">
+        android:paddingBottom="@dimen/main_bottom_padding">
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="@dimen/header_bottom_spacing"
-            android:fontFamily="sans-serif-medium"
             android:gravity="center_vertical"
             android:minHeight="@dimen/header_min_height"
             android:text="@string/main_title"
             android:textColor="@color/white"
-            android:textSize="@dimen/main_text_size" />
+            android:textAppearance="@style/TextAppearance.PlaylistMaker.ScreenTitle" />
 
         <Button
             android:id="@+id/search_button"
             style="@style/Widget.PlaylistMaker.MainButton"
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
             android:layout_marginBottom="@dimen/screen_spacing"
-            android:layout_weight="1"
             android:text="@string/main_search"
             app:icon="@drawable/ic_search" />
 
         <Button
             android:id="@+id/media_library_button"
             style="@style/Widget.PlaylistMaker.MainButton"
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
             android:layout_marginBottom="@dimen/screen_spacing"
-            android:layout_weight="1"
             android:text="@string/main_media_library"
             app:icon="@drawable/ic_media" />
 
         <Button
             android:id="@+id/settings_button"
             style="@style/Widget.PlaylistMaker.MainButton"
-            android:layout_width="match_parent"
-            android:layout_height="0dp"
-            android:layout_weight="1"
             android:text="@string/main_settings"
             app:icon="@drawable/ic_settings" />
     </LinearLayout>
